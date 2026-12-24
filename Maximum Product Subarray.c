@@ -8,6 +8,9 @@ int maxproduct(int a[], int n)
     int rtol = 1;
     for (int i =0; i<n; i++)
     {
+        if (n==1){
+            return a[0];
+        }
         if (ltor == 0)
         {
             ltor = 1;
